@@ -20,3 +20,5 @@
 - Gate pola pemenang (a)(b)(c): 3/3 LULUS.
 - Gate 0: LULUS (151 chars, feasible). Gate 4: keluarga baru, bukan micro-tuning.
 - Verdict: GO — menunggu parent bundle + submit. Builder STOP sebelum bundle/submit.
+- Local check: `makefun check` 4 passed (competition_open, snapshot, license_osi MIT, entrypoint python3.13), 1 failed = transcripts_present only (parent bundles), 14 skipped; entry.txt 151 chars / 1 line / mode 0644; `grade-local` N/A (sealed scorer).
+- Repo public, About verified via `gh repo view`: homepage https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b, topic makefun.

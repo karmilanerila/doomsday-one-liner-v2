@@ -65,7 +65,9 @@ Closed one-liner winners (winner-patterns §1, live finals): Afterbell 780861 (p
 - Gate 4: keluarga mekanisme BARU (bukan micro-tuning); gain lokal +16 poin (+23,5% vs V1 lokal) — closure gap judge-point tidak bisa diukur secara lokal, dicatat apa adanya.
 - Verdict: GO untuk bundle/submit oleh parent (STOP di sini sesuai brief — builder tidak bundle/submit).
 
-## Local check
+## Local check (run 00:xx WIB 5 Des 2026, kit level 95)
 
-- `python3 main.py` with MAKEFUN_OUTPUT_DIR set writes `entry.txt` (151 chars, UTF-8, single line, mode 0644); pre-check assert 1–200 chars + single line passes.
-- `makefun grade-local` / `check` run — see STATUS.md for result.
+- `python3 main.py` (MAKEFUN_OUTPUT_DIR=/tmp/doom-v2-out) writes `entry.txt`: 151 chars, 1 line, UTF-8, mode 0644; pre-check assert 1–200 chars + single line passes.
+- `makefun check --kit <kit> --repo .` on commit 83996de5: 4 passed, 1 failed, 14 skipped, 5 checked at submission. Passed: competition_open, snapshot (5 files, 10,962 bytes), license_osi (MIT SPDX), entrypoint (main.py → python3.13, accepted). FAILED: transcripts_present only — expected, transcripts are bundled by parent (builder STOPs before bundle). At-submission checks (repo_public, repo_owner, repo_created_after_open, commit_in_repo, duplicate_snapshot) pending GitHub push — repo now created + pushed (see below). `grade-local` not applicable: sealed scorer, house grades from its competition directory.
+- Kit note in check output suggesting re-download (curl|tar) was NOT followed, per brief.
+- Repo: https://github.com/karmilanerila/doomsday-one-liner-v2 — public, About homepage https://make.fun/c/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b + topic makefun, verified via `gh repo view`.
